@@ -1,4 +1,4 @@
-Let's firstly cover why I am interested in keeping the project alive. After leaving the New Zealand Transport Agency, I thought that I would be finished with it. But when discussing it with my new employer, the engineering team pushed to have it implemented, and honestly it aligned very well with our ISO27001 certification roadmap. We implemented the SDLT and achieved ISO27001 certification using it. The SDLT was even called out as a key strength in our ISO27001 certification audit report. 
+Let's firstly cover why I am interested in keeping the project alive. After leaving the New Zealand Transport Agency, I thought that I would be finished with the SDLT. I had completed designs for version 3, but had no considerations for implementing it again. But when discussing it with my new employer, the engineering team pushed to have it implemented, and honestly it aligned very well with our ISO27001 certification roadmap. We implemented the SDLT and achieved ISO27001 certification using it. The SDLT was even called out as a key strength in our ISO27001 certification audit report. 
 
 **So why has it now been forked?**
 
