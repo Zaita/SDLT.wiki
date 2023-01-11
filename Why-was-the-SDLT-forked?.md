@@ -13,3 +13,5 @@ Since August 2022, I have attempted many times to engage the NZTA for a discussi
 In December 2022, I provided the NZTA with an options paper that would allow them to provide a response on their plans for the future of the SDLT. Again, they decided not to engage or respond. Because of this, the only option remaining was to fork the project. 
 
 The project has now been forked from the NZTA and the master repositories now reside at [https://github.com/Zaita/SDLT](https://github.com/Zaita/SDLT). While this is definitely the last option I would have liked, the NZTA have been impossible to deal with.
+
+The project will continue under the same BSD license, with some code fixes and features already been pushed to these repositories.
