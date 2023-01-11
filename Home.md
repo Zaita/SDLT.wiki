@@ -1,6 +1,6 @@
 Welcome to the SDLT wiki!
 
-The SDLT is a self-service web-app that provides a workflow through a Delivery or Change Lifecycle process. This tool collects information about a deliverable and determines the tasks the submitter must complete in order to get approval for a production deployment.
+The SDLT is a self-service web-app that provides a workflow through a Delivery or Change Lifecycle process. This tool collects information about a deliverable and determines the tasks the submitter must complete in order to get approval for a production deployment. To learn more about the SDLT please visit the "[What is the SDLT](https://github.com/Zaita/SDLT/wiki/What-is-the-SDLT%3F)" page.
 
 The SDLT is built from 4 fundamental pieces of functionality:
 
